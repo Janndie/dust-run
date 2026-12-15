@@ -1,0 +1,31 @@
+{
+  "name": "dust-run",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsx --test tests/physics.test.ts tests/progression.test.ts tests/geometry.test.ts tests/encounters.test.ts tests/pulse.test.ts tests/presentation.test.ts",
+    "qa": "node scripts/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource/oswald": "^5.2.5",
+    "@fontsource/russo-one": "^5.2.5",
+    "matter-js": "^0.20.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.19.8",
+    "@types/node": "^22.15.0",
+    "@types/three": "^0.180.0",
+    "playwright": "1.56.1",
+    "tsx": "^4.20.5",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.1"
+  }
+}
